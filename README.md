@@ -11,3 +11,6 @@ package.json
  npm list jest
 jtesting@1.0.0 C:\Users\banda\JTesting
 └── jest@30.5.2
+## To run test in this repo
+npm install
+npm test
