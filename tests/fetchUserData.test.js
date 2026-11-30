@@ -17,3 +17,5 @@ test("when user Id is not supplied then error is thrown",async()=>{
         expect(error.message).toBe("UserId not provided");
     }
 })
+/*Given/when /Then
+AAA arrange action Assertion*/ 
